@@ -178,7 +178,7 @@ public class HoSo extends javax.swing.JFrame {
             lblgioi.setText(rs.getString("GTSV"));
             lblchi.setText(rs.getString("DiaChiSV"));
             lblsdt.setText(String.valueOf(rs.getInt("SdtSV")));
-            lblemail.setText(rs.getString("EmailGV"));
+            lblemail.setText(rs.getString("EmailSV"));
         } else {
             JOptionPane.showMessageDialog(this, "Không tìm thấy sinh viên!");
         }
